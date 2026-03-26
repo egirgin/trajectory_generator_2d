@@ -54,7 +54,7 @@ This project requires Python 3 and several common scientific libraries.
 
 1.  Clone the repository:
     ```bash
-    git clone [https://your-repo-url.com/ground-truth-generator.git](https://your-repo-url.com/ground-truth-generator.git)
+    git clone https://github.com/egirgin/trajectory_generator_2d.git
     cd ground-truth-generator
     ```
 
